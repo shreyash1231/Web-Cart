@@ -1,56 +1,59 @@
-# Coding Assessment L-2 Code Submission Process with Boilerplate
+📦 Bundle Builder
 
-Welcome to the coding assessment l2. We are excited to see your skills in action. Please follow the instructions below to submit your solution.
+A simple web-based application where users can create a bundle of products. When users add at least 3 products, they get a 30% discount. The app includes a progress bar, quantity controls, a dynamic subtotal/discount display, and placeholder states when no products are added.
 
-## Getting Started
+-------------------------------------------------------
+🚀 Features
+- 🛒 Add to Bundle button to add products.
+- 🖼 Dynamic product rendering from assets folder.
+- 🔄 Quantity controls (increase/decrease items).
+- ❌ Remove items from bundle.
+- 📊 Progress bar that fills (1/3, 2/3, full) based on the number of products added.
+- 💰 Automatic discount calculation (30% for 3 or more products).
+- 📌 Reset state with placeholders when bundle is empty.
 
-1. **Clone or Download:**
-   - If using Git, clone the repository using the following command:
-     ```
-     git clone https://github.com/mmdmrishabh/Coding-assessment-l2-Boilerplate-code.git
-     ```
-   - Alternatively, download the code as a ZIP file and extract it.
+-------------------------------------------------------
+🛠️ Tech Stack
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
 
-2. **Navigate to Project Directory:**
+-------------------------------------------------------
+📂 Project Structure
+bundle-builder/
+│
+├── index.html          # Main HTML file
+├── style.css           # Styles for the app
+├── script.js           # JavaScript logic
+└── assets/             # Images used in the project
+    ├── Image.png
+    ├── Image 500.png
+    ├── Container.png
+    ├── Container (1).png
+    ├── Image (1).png
+    └── Image (2).png
 
-3. **Explore the Structure:**
-Take a moment to review the project structure:
+-------------------------------------------------------
+⚙️ Installation and Setup
+1. Clone this repository:
+   git clone https://github.com/your-username/bundle-builder.git
+   cd bundle-builder
 
-        project-root/
-        |-- index.html
-        |-- style.css
-        |-- script.js
-        |-- README.md
-- `index.html`: Main HTML file for your project.
-- `style.css`: CSS file for styling.
-- `script.js`: JavaScript file for scripting logic.
-- `README.md`: Documentation for your project.
-  
-> **Important:** Avoid using additional files or a single file for your code. Feel free to organize asset files by creating a separate folder.
+2. Open index.html in your browser:
+   - You can open the file directly or use a local server (like Live Server in VS Code).
 
-## Development and Testing
+-------------------------------------------------------
+💡 Usage
+1. Open the app in the browser.
+2. Click "Add to Bundle +" on products to add them to the bundle.
+3. The progress bar will fill based on the number of products added.
+4. Use + or - buttons to change quantity.
+5. Remove items using the 🗑 icon.
+6. Once 3 items are added, a 30% discount is applied automatically.
 
-4. **Start Working:**
-- Read all requirements that are shared with design files.
-- Open `index.html` in your browser to view the initial state of the project, And start coding.
-- Modify the `style.css` and `script.js` files to implement your solution.
-5. **Testing:**
-- Test your code to ensure it produces the expected output.
-- Ensure that the console (Developer Tools) does not display any errors.
+-------------------------------------------------------
+🖼 Screenshots
+Empty Bundle        | Bundle with 3 items
+--------------------|---------------------
+(Add screenshots)   | (Add screenshots)
 
-
----
-## Updated Submission Guidelines
-
-1. Fill out the form provided at [this link](https://forms.gle/Ubnfd2LGGHgwGorp6).
-2. Provide the GitHub repository link of your project in the designated field.
-3. Share the hosted link of your project in the appropriate field.
-
-
-## Important Notes
-
-- Do not use any third-party libraries or frameworks.
-- Ensure that your project works as intended and is free from errors.
-- Make sure to include clear instructions on how to run your project (if necessary).
-
-Good luck! We look forward to reviewing your submission.

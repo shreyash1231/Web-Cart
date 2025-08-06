@@ -1,22 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
-    <!-- REPLACE THIS WITH YOUR PROJECT NAME. EXAMPLE - Category tabs -->
-    <title>Coding Assesment L2 boilerplate</title>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bundle Builder</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Your code goes here -->
-    <div class="container">
-        <a href="https://github.com/mmdmrishabh/Coding-assessment-l2-Boilerplate-code/blob/main/Readme.md" target="_blank">Read how to work with boilerplate</a>
-    </div>
-    <!-- Happy coding 😊 -->
-    <script src="./script.js"></script>
-</body>
+  <div class="heading">
+    <span>Buy 3 and Save 30%</span>
+  </div>
 
+  <div class="main-container">
+    <!-- Product Grid -->
+    <div class="container">
+  <div class="image-item" data-name="Tie-Dye Lounge Set" data-price="150" data-image="assets/Image.png">
+    <img src="assets/Image.png" alt="Image 1">
+    <div class="product-details">
+      <p class="product-title">Tie-Dye Lounge Set</p>
+      <p class="product-price">$150.00</p>
+      <button class="add-button">Add to Bundle <span>+</span></button>
+    </div>
+  </div>
+
+  <div class="image-item" data-name="Urban Sportswear Combo" data-price="150" data-image="assets/Image 500.png">
+    <img src="assets/Image 500.png" alt="Image 2">
+    <div class="product-details">
+      <p class="product-title">Sunburst Tracksuit</p>
+      <p class="product-price">$150.00</p>
+      <button class="add-button">Add to Bundle <span>+</span></button>
+    </div>
+  </div>
+
+  <div class="image-item" data-name="Oversized Knit & Coat" data-price="150" data-image="assets/Container.png">
+    <img src="assets/Container.png" alt="Image 3">
+    <div class="product-details">
+      <p class="product-title">Retro Red Streetwear</p>
+      <p class="product-price">$150.00</p>
+      <button class="add-button">Add to Bundle <span>+</span></button>
+    </div>
+  </div>
+
+  <div class="image-item" data-name="Sunburst Tracksuit" data-price="150" data-image="assets/Container (1).png">
+    <img src="assets/Container (1).png" alt="Image 4">
+    <div class="product-details">
+      <p class="product-title">Urban Sportwear Combo</p>
+      <p class="product-price">$150.00</p>
+      <button class="add-button">Add to Bundle <span>+</span></button>
+    </div>
+  </div>
+
+  <div class="image-item" data-name="Classic Hoodie" data-price="150" data-image="assets/Image (1).png">
+    <img src="assets/Image (1).png" alt="Image 5">
+    <div class="product-details">
+      <p class="product-title">Oversized Knit & Coat</p>
+      <p class="product-price">$150.00</p>
+      <button class="add-button">Add to Bundle <span>+</span></button>
+    </div>
+  </div>
+
+  <div class="image-item" data-name="Stylish Jacket" data-price="150" data-image="assets/Image (2).png">
+    <img src="assets/Image (2).png" alt="Image 6">
+    <div class="product-details">
+      <p class="product-title">Chic Monochrome Blazer</p>
+      <p class="product-price">$150.00</p>
+      <button class="add-button">Add to Bundle <span>+</span></button>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Bundle Cart -->
+    <div class="bundle-cart">
+      <div class="bundle-cart-header">
+        <h3>Create a Bundle</h3>
+        <p>Add at <strong>least 3</strong> products and <strong>Save 30%</strong>.</p>
+        <div class="progress-line">
+          <div class="progress-bar"></div>
+        </div>
+      </div>
+      <div class="bundle-items">
+        <div class="placeholder"></div>
+        <div class="placeholder"></div>
+        <div class="placeholder"></div>
+      </div>
+
+      <div class="bundle-summary">
+        <div class="summary-line">
+          <span>Discount</span>
+          <span class="discount">- $0.00 (0%)</span>
+        </div>
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span class="subtotal">$0.00</span>
+        </div>
+        <button class="checkout-button">Add 3 Items to Proceed</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
