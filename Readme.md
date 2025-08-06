@@ -19,6 +19,7 @@ A simple web-based application where users can create a bundle of products. When
 - JavaScript (Vanilla)
 
 -------------------------------------------------------
+```
 📂 Project Structure
 bundle-builder/
 │
@@ -32,7 +33,7 @@ bundle-builder/
     ├── Container (1).png
     ├── Image (1).png
     └── Image (2).png
-
+```
 -------------------------------------------------------
 ⚙️ Installation and Setup
 1. Clone this repository:
